@@ -46,7 +46,7 @@ const PointCloud: FC<PointCloudType> = ({
   const setModelLoaded = useStore(state => state.setModelLoaded)
   const model = useStore(state => state.model)
   const asset_path = isProd() ?
-    `https://cdn.tochkadostupa.spb.ru/the_sociophobic/splaces/pcd/${model}.pcd`
+    `https://the-sociophobic.github.io/splaces/pcd/${model}.pcd`
     :
     `./splaces/pcd/${model}.pcd`
   const obj = useLoader(
